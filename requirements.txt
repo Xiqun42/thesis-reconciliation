@@ -1,0 +1,10 @@
+numpy==2.2.5
+pandas==2.2.3
+scipy==1.15.2
+matplotlib==3.10.1
+cvxpy==1.6.5
+mosek==11.0.18
+prophet==1.1.6
+jupyter==1.1.1
+nbformat==5.10.4
+nbclient==0.10.2

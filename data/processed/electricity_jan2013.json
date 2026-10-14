@@ -1,0 +1,9 @@
+{
+  "source_filename": "LD2011_2014.txt",
+  "rows": 2688,
+  "client_columns": 370,
+  "window_start": "2013-01-01",
+  "window_end_exclusive": "2013-01-29",
+  "original_tokens_preserved": true,
+  "sha256": "4cd61345c6ac5c87818f7152668cd4c6109b0a3c7de707bcdcee41ffa865e7aa"
+}

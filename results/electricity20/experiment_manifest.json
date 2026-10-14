@@ -1,0 +1,96 @@
+{
+  "data_path": "data/processed/electricity_jan2013.txt",
+  "split_sizes": {
+    "fit": 1344,
+    "validation": 672,
+    "test": 672
+  },
+  "selection_and_grouping_period": [
+    "2013-01-01 00:00:00",
+    "2013-01-15 00:00:00"
+  ],
+  "validation_period": [
+    "2013-01-15 00:00:00",
+    "2013-01-22 00:00:00"
+  ],
+  "test_period": [
+    "2013-01-22 00:00:00",
+    "2013-01-29 00:00:00"
+  ],
+  "forecast_protocol": "rolling seasonal-naive: lagged actuals available before each timestamp",
+  "n_bottom": 20,
+  "n_groups": 4,
+  "n_all_series": 25,
+  "bootstrap": 300,
+  "alpha_grid": [
+    0.5,
+    0.7,
+    0.9,
+    0.99
+  ],
+  "row_grid": [
+    96,
+    192
+  ],
+  "chosen_alpha": 0.5,
+  "chosen_rows": 96,
+  "fit_residual_rows_available": 672,
+  "final_residual_rows_available": 1344,
+  "fit_lags": {
+    "Total": 96,
+    "Group_01": 96,
+    "Group_02": 96,
+    "Group_03": 96,
+    "Group_04": 96,
+    "MT_001": 96,
+    "MT_020": 96,
+    "MT_038": 672,
+    "MT_059": 672,
+    "MT_078": 96,
+    "MT_098": 672,
+    "MT_118": 96,
+    "MT_136": 672,
+    "MT_156": 672,
+    "MT_175": 96,
+    "MT_195": 672,
+    "MT_214": 96,
+    "MT_234": 96,
+    "MT_253": 96,
+    "MT_272": 96,
+    "MT_292": 96,
+    "MT_311": 96,
+    "MT_331": 96,
+    "MT_350": 96,
+    "MT_370": 96
+  },
+  "final_lags": {
+    "Total": 672,
+    "Group_01": 672,
+    "Group_02": 96,
+    "Group_03": 96,
+    "Group_04": 96,
+    "MT_001": 672,
+    "MT_020": 96,
+    "MT_038": 672,
+    "MT_059": 672,
+    "MT_078": 672,
+    "MT_098": 672,
+    "MT_118": 96,
+    "MT_136": 672,
+    "MT_156": 672,
+    "MT_175": 96,
+    "MT_195": 672,
+    "MT_214": 96,
+    "MT_234": 96,
+    "MT_253": 672,
+    "MT_272": 96,
+    "MT_292": 96,
+    "MT_311": 96,
+    "MT_331": 96,
+    "MT_350": 96,
+    "MT_370": 672
+  },
+  "solver": "MOSEK",
+  "solver_time_limit_sec": 300.0,
+  "seed": 42
+}

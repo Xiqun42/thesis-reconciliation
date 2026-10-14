@@ -1,0 +1,3 @@
+method,test_mean_series_MAE,test_mean_series_RMSE
+Least squares,0.7245438186965935,0.8949407311530716
+Original SDP,0.7245438181080498,0.8949407302767872

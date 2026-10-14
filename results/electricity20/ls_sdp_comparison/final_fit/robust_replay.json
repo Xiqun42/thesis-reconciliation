@@ -1,0 +1,10 @@
+{
+  "status": "optimal",
+  "solver": "MOSEK",
+  "objective": 0.4442755448223874,
+  "solve_wall_seconds": 3.5619377000257373,
+  "solver_seconds": 2.3030629,
+  "comparison_time_limit": 180.0,
+  "comparison_eps": null,
+  "legacy_psd_auxiliary_variables": 2
+}

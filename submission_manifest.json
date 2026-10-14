@@ -1,0 +1,26 @@
+{
+  "thesis": "LMU_SLDS_Thesis_Template (11).pdf",
+  "prepared_date": "2026-10-14",
+  "upstream": "https://github.com/isct-nakatalab/hierarchical-tsf-robust-reconciliation",
+  "python": "3.12.7 | packaged by Anaconda, Inc. | (main, Oct  4 2024, 13:17:27) [MSC v.1929 64 bit (AMD64)]",
+  "comparison_cases": {
+    "simulation_T36": "simulation/ls_sdp_comparison/T36_seed2026",
+    "simulation_T16": "simulation/ls_sdp_comparison/T16_seed2026",
+    "ny_taxi": "ny_taxi/ls_sdp_comparison/final_fit",
+    "electricity20": "electricity20/ls_sdp_comparison/final_fit"
+  },
+  "source_sha256": {
+    "my-work\\paper_used\\Electricity_Load_20Clients_Robust.ipynb": "3c6c3e419b41db1935ad6325bb9e7ef9857732d2dc9dd4dae08b75dafef80c4c",
+    "my-work\\paper_used\\NY_Taxi_Robust_Reconciliation.ipynb": "002eae8dad67dc36a4e44a0297d3fc967ccf48870e59e3df05f29b58bffca506",
+    "my-work\\paper_used\\Simulation_v3_B3_Shrinkage_Robust_Tsensitivity.ipynb": "1eb28a14d2831997c627b958fedf016f45e061da68ea638c55f5d238d01efa9a",
+    "my-work\\paper_used\\electricity20_revised.py": "88ab15431b965f7c5595314c3122edf8849b14975a3f32271050247c0eac2646",
+    "my-work\\paper_used\\ls_robust_comparison.py": "d0e9c18d409b515a1d3ee8b55052bd6bb3803e2980aaa37f9c2e911a6ee79f96",
+    "hierarchical_forecast\\base_forecast.py": "d1ead80d64279adc39ad7fb9d95667e4a70e19a86ba5bfeea3debd7de88a6d17",
+    "hierarchical_forecast\\evaluation.py": "1cd381a33eabf883d41a2bcc59acb7532bd9c9cbc4d62750c81eb83052d29e95",
+    "hierarchical_forecast\\previous.py": "89afa06a57a7a842a9e632c88b46fbc92b73c90137ac28cd5673c18af7082178",
+    "hierarchical_forecast\\proposal.py": "13439d3a6388dcd9b89181ce9a6c984a342ed506c00a342272ff594826e3dbc4"
+  },
+  "numeric_sources_unchanged": true,
+  "notebook_changes": "Thematic grouping, relative paths, review/rerun switches, standard metadata; original numerical routines retained.",
+  "comparison_organization": "Appended to the three thematic notebooks, immediately after their main experiments."
+}

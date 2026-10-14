@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.npz binary
+*.png binary
+*.pdf binary
+# Preserve the extracted dataset's recorded byte checksum across platforms.
+data/processed/electricity_jan2013.txt -text
