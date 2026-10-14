@@ -1,7 +1,7 @@
 # Forecast Reconciliation with MinT — thesis code
 
 Code and recorded results accompanying the final thesis
-`LMU_SLDS_Thesis_Template (11).pdf`. Three forecast-accuracy experiments and
+`Forecast reconciliation with MinT`. Three forecast-accuracy experiments and
 four closed-form least-squares versus original SDP comparisons are included.
 
 ## Start here
