@@ -1,8 +1,25 @@
-# Forecast Reconciliation with MinT — thesis code
+# Hierarchical time series forecasting with MinT
 
-Code and recorded results accompanying the final thesis
-`Forecast reconciliation with MinT`. Three forecast-accuracy experiments and
-four closed-form least-squares versus original SDP comparisons are included.
+**Xiqun Li · Bachelor’s thesis · LMU Munich**  
+[Interactive project website](https://xiqun42.github.io/thesis-reconciliation/) · [Notebooks](notebooks/) · [Recorded results](results/) · [Verification](docs/VALIDATION.md)
+
+If each taxi zone has its own demand forecast, how can we make those forecasts add up to the city total while keeping errors low? I compared reconciliation methods on two real datasets and a simulation.
+
+## Findings
+
+| Experiment | Lowest mean error | Comparison with base forecasts |
+|---|---|---|
+| [NYC taxi demand](results/ny_taxi/paper_style_summary.csv) | Robust | MAE fell from 44.64 to **40.63** (9.0%). RMSE fell from 58.46 to **52.78** (9.7%). |
+| [Electricity demand](results/electricity20/electricity_paper_summary_20clients_robust.csv) | MinT WLSs | MAE fell from 327.28 to **326.02**. Robust reconciliation increased error. |
+| [Simulation](results/simulation/summary.csv) | MinT Shrinkage among non-oracle methods | RMSE fell from 1.780 to **1.246**. Oracle MinT uses the true covariance. |
+
+The choice of method mattered. Robust reconciliation performed best for taxi demand, while structural scaling worked better for electricity. Compare errors within each dataset because their units differ.
+
+## Research contribution
+
+I derived a closed-form least-squares solution for unconstrained empirical robust reconciliation. In four recorded comparisons against the original semidefinite program, relative gaps in worst-case loss were below 10⁻⁹. Similar calibration losses do not guarantee identical coefficients or test predictions.
+
+[Inspect the taxi comparison](results/ny_taxi/ls_sdp_comparison/final_fit/comparison.csv) · [Check the four fits](scripts/verify_submission.py)
 
 ## Start here
 
